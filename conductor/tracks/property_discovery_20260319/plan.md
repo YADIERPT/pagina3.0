@@ -4,9 +4,9 @@
 - [x] Task: Define property data model and create mock data file [0f49f9d]
     - [x] Create `test/data/properties.json` with sample luxury listings
     - [x] Define TypeScript interface for Property in `test/types/property.ts`
-- [ ] Task: Create data fetching utility
-    - [ ] Write unit tests for data fetching function
-    - [ ] Implement `getProperties` function to fetch from local JSON
+- [x] Task: Create data fetching utility [7983e29]
+    - [x] Write unit tests for data fetching function
+    - [x] Implement `getProperties` function to fetch from local JSON
 - [ ] Task: Conductor - User Manual Verification 'Phase 1: Core Property Data & Mocking' (Protocol in workflow.md)
 
 ## Phase 2: Component Architecture & Styling
