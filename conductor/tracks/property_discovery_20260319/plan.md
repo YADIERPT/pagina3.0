@@ -1,0 +1,28 @@
+# Implementation Plan: Property Discovery Screen
+
+## Phase 1: Core Property Data & Mocking
+- [ ] Task: Define property data model and create mock data file
+    - [ ] Create `test/data/properties.json` with sample luxury listings
+    - [ ] Define TypeScript interface for Property in `test/types/property.ts`
+- [ ] Task: Create data fetching utility
+    - [ ] Write unit tests for data fetching function
+    - [ ] Implement `getProperties` function to fetch from local JSON
+- [ ] Task: Conductor - User Manual Verification 'Phase 1: Core Property Data & Mocking' (Protocol in workflow.md)
+
+## Phase 2: Component Architecture & Styling
+- [ ] Task: Build reusable PropertyCard component
+    - [ ] Write unit tests for `PropertyCard` (props, rendering, edge cases)
+    - [ ] Implement `PropertyCard` using Tailwind CSS 4 utility classes
+- [ ] Task: Build PropertyList/Grid component
+    - [ ] Write unit tests for `PropertyList` (mapping, empty states)
+    - [ ] Implement `PropertyList` to display property cards
+- [ ] Task: Conductor - User Manual Verification 'Phase 2: Component Architecture & Styling' (Protocol in workflow.md)
+
+## Phase 3: Page Integration & Final Polish
+- [ ] Task: Integrate Property Discovery on main page
+    - [ ] Write unit tests for `Home` page (data fetching, layout)
+    - [ ] Update `test/app/page.tsx` to fetch and display properties
+- [ ] Task: Final responsive audit and mobile polish
+    - [ ] Ensure proper grid layout on mobile/tablet/desktop
+    - [ ] Add loading/empty states
+- [ ] Task: Conductor - User Manual Verification 'Phase 3: Page Integration & Final Polish' (Protocol in workflow.md)
