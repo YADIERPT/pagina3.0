@@ -13,9 +13,9 @@
 - [x] Task: Build reusable PropertyCard component [e9cefea]
     - [x] Write unit tests for `PropertyCard` (props, rendering, edge cases)
     - [x] Implement `PropertyCard` using Tailwind CSS 4 utility classes
-- [ ] Task: Build PropertyList/Grid component
-    - [ ] Write unit tests for `PropertyList` (mapping, empty states)
-    - [ ] Implement `PropertyList` to display property cards
+- [x] Task: Build PropertyList/Grid component [3b881f1]
+    - [x] Write unit tests for `PropertyList` (mapping, empty states)
+    - [x] Implement `PropertyList` to display property cards
 - [ ] Task: Conductor - User Manual Verification 'Phase 2: Component Architecture & Styling' (Protocol in workflow.md)
 
 ## Phase 3: Page Integration & Final Polish
