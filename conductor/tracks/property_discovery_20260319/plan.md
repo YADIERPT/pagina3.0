@@ -1,9 +1,9 @@
 # Implementation Plan: Property Discovery Screen
 
 ## Phase 1: Core Property Data & Mocking
-- [ ] Task: Define property data model and create mock data file
-    - [ ] Create `test/data/properties.json` with sample luxury listings
-    - [ ] Define TypeScript interface for Property in `test/types/property.ts`
+- [x] Task: Define property data model and create mock data file [0f49f9d]
+    - [x] Create `test/data/properties.json` with sample luxury listings
+    - [x] Define TypeScript interface for Property in `test/types/property.ts`
 - [ ] Task: Create data fetching utility
     - [ ] Write unit tests for data fetching function
     - [ ] Implement `getProperties` function to fetch from local JSON
