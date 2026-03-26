@@ -9,14 +9,14 @@
     - [x] Implement `getProperties` function to fetch from local JSON
 - [x] Task: Conductor - User Manual Verification 'Phase 1: Core Property Data & Mocking' (Protocol in workflow.md)
 
-## Phase 2: Component Architecture & Styling
+## Phase 2: Component Architecture & Styling [checkpoint: fd0f56d]
 - [x] Task: Build reusable PropertyCard component [e9cefea]
     - [x] Write unit tests for `PropertyCard` (props, rendering, edge cases)
     - [x] Implement `PropertyCard` using Tailwind CSS 4 utility classes
 - [x] Task: Build PropertyList/Grid component [3b881f1]
     - [x] Write unit tests for `PropertyList` (mapping, empty states)
     - [x] Implement `PropertyList` to display property cards
-- [ ] Task: Conductor - User Manual Verification 'Phase 2: Component Architecture & Styling' (Protocol in workflow.md)
+- [x] Task: Conductor - User Manual Verification 'Phase 2: Component Architecture & Styling' (Protocol in workflow.md) [fd0f56d]
 
 ## Phase 3: Page Integration & Final Polish
 - [ ] Task: Integrate Property Discovery on main page
