@@ -19,9 +19,9 @@
 - [x] Task: Conductor - User Manual Verification 'Phase 2: Component Architecture & Styling' (Protocol in workflow.md) [fd0f56d]
 
 ## Phase 3: Page Integration & Final Polish
-- [ ] Task: Integrate Property Discovery on main page
-    - [ ] Write unit tests for `Home` page (data fetching, layout)
-    - [ ] Update `test/app/page.tsx` to fetch and display properties
+- [x] Task: Integrate Property Discovery on main page [105b44c]
+    - [x] Write unit tests for `Home` page (data fetching, layout)
+    - [x] Update `test/app/page.tsx` to fetch and display properties
 - [ ] Task: Final responsive audit and mobile polish
     - [ ] Ensure proper grid layout on mobile/tablet/desktop
     - [ ] Add loading/empty states
